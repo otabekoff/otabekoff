@@ -6,11 +6,31 @@ Uzbekistan Top Contributor Ranking: [![gayanvoice/top-github-users/uzbekistan](h
 
 I'm **Otabek Sadiridinov**, a Senior Software Engineer from **Namangan, Uzbekistan** <img src="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f1fa-1f1ff.png" width="14" alt="Uzbekistan flag" />. I build desktop apps, developer tools and audio software, lately in C++, Rust, TypeScript and Flutter.
 
-Since joining GitHub I've been contributing to open source (fixing bugs, reporting issues) and building my own design system and developer tools.
+<h3>Open Source & Developer Ecosystem</h3>
+
+<p>
+  Since joining GitHub, I've been contributing to open source by fixing bugs,
+  reporting issues, and improving existing projects. Alongside that, I'm
+  building my own design system and developer tools to make development
+  workflows better.
+</p>
+
+<table>
+  <tr>
+    <td align="center">
+      <p><strong>Top GitHub Contributor in Uzbekistan</strong></p>
+      <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/uzbekistan.md#otabekoff">
+        <img
+          src="https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/uzbekistan/otabekoff.svg"
+          alt="Otabek's GitHub contributor ranking in Uzbekistan"
+        />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ### Projects
 <!-- PROJECTS:START -->
-
 <p align="center">
 <a href="https://github.com/otabekoff/voice-frame-pro"><picture><source media="(max-width: 544px)" srcset="cards/voice-frame-pro-mobile.svg"/><img src="cards/voice-frame-pro.svg" alt="voice-frame-pro: Real-time voice denoiser plugin (VST3) built with JUCE and RNNoise"/></picture></a>
 <a href="https://github.com/otabekoff/book-craft"><picture><source media="(max-width: 544px)" srcset="cards/book-craft-mobile.svg"/><img src="cards/book-craft.svg" alt="book-craft: Write a book in Markdown, get a Windows app: portable .exe, setup .exe, .msi or .msix. Tauri 2 + Rust + Vue."/></picture></a>
