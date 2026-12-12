@@ -1,7 +1,5 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you. 👋</h1>
 
-Uzbekistan Top Contributor Ranking: [![gayanvoice/top-github-users/uzbekistan](https://raw.githubusercontent.com/gayanvoice/top-github-users-ranking/main/svg/uzbekistan/otabekoff.svg)](https://github.com/gayanvoice/top-github-users/blob/main/markdown/public_contributions/uzbekistan.md#otabekoff)
-
 <!--[![Donate](https://img.shields.io/badge/Donate-Payme-green.svg)](payme.uz/mufiyd)-->
 
 I'm **Otabek Sadiridinov**, a Senior Software Engineer from **Namangan, Uzbekistan** <img src="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f1fa-1f1ff.png" width="14" alt="Uzbekistan flag" />. I build desktop apps, developer tools and audio software, lately in C++, Rust, TypeScript and Flutter.
