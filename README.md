@@ -29,6 +29,7 @@ I'm **Otabek Sadiridinov**, a Senior Software Engineer from **Namangan, Uzbekist
 
 ### Projects
 <!-- PROJECTS:START -->
+
 <p align="center">
 <a href="https://github.com/otabekoff/voice-frame-pro"><picture><source media="(max-width: 544px)" srcset="cards/voice-frame-pro-mobile.svg"/><img src="cards/voice-frame-pro.svg" alt="voice-frame-pro: Real-time voice denoiser plugin (VST3) built with JUCE and RNNoise"/></picture></a>
 <a href="https://github.com/otabekoff/book-craft"><picture><source media="(max-width: 544px)" srcset="cards/book-craft-mobile.svg"/><img src="cards/book-craft.svg" alt="book-craft: Write a book in Markdown, get a Windows app: portable .exe, setup .exe, .msi or .msix. Tauri 2 + Rust + Vue."/></picture></a>
